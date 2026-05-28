@@ -110,25 +110,6 @@ Open [http://localhost:5173](http://localhost:5173) 🎉
 
 ---
 
-## 🌐 Deployment
-
-### Frontend → Vercel
-
-1. Push to GitHub
-2. Import repo in [vercel.com](https://vercel.com)
-3. Set **Root Directory** to `frontend`
-4. Add environment variable: `VITE_API_URL=https://your-backend.onrender.com`
-5. Deploy!
-
-### Backend → Render
-
-1. Create account at [render.com](https://render.com)
-2. New → Web Service → Connect your repo
-3. Set **Root Directory** to `backend`
-4. **Build Command**: `npm install`
-5. **Start Command**: `npm start`
-6. Add all environment variables from `.env`
-7. Deploy!
 
 ### Database → PlanetScale
 
